@@ -45,5 +45,6 @@ Azure Cosmos DB (Documents container)
 3. Wait 10–30 seconds
 4. Open Cosmos DB → Data Explorer → `BlobIndexDB` → `Documents` → Items  
    → You will see a new document with full metadata!
-
+## Run Locally
+npm i -g azure-functions-core-tools@4 --unsafe-perm trueP func azurite func start
 
