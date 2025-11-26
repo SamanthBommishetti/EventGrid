@@ -5,7 +5,6 @@ import re
 import azure.functions as func
 from azure.functions import EventGridEvent
 
-# --- LAZY INITIALIZATION (THIS FIXES YOUR PROBLEM) ---
 blob_service_client = None
 cosmos_container = None
 
